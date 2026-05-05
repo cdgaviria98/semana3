@@ -1,0 +1,11 @@
+
+
+Mantener un registro de cambios con herramientas como Git es importante
+porque permite saber qué se modificó, cuándo y quién lo hizo. 
+Esto ayuda a entender la evolución del proyecto y a evitar confusiones 
+entre versiones.
+
+También facilita corregir errores, ya que puedes volver a versiones anteriores
+si algo falla. Además, permite que varias personas trabajen al mismo tiempo 
+sin sobrescribir el trabajo de otros, haciendo el desarrollo más ordenado 
+y colaborativo.

@@ -1,0 +1,15 @@
+Pregunta 7 — Explicar conceptos básicos de Git
+Abre el archivo conceptos-git.txt y escribe una explicación corta 
+de los siguientes conceptos:
+
+Repositorio
+Es el lugar donde se guarda un proyecto y todos sus archivos.
+También guarda el historial de cambios realizados.
+
+Commit
+Es un registro de cambios que haces en el proyecto.
+Sirve para guardar una versión específica con un mensaje descriptivo.
+
+Push
+Es la acción de enviar los cambios (commits) al repositorio remoto.
+Permite que otros vean y tengan tu trabajo actualizado.
